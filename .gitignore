@@ -1,0 +1,22 @@
+# --- oh-my-claudecode runtime state ---
+# OMC writes sessions, plans, logs and transcripts under .omc/ — keep local.
+# Exception: .omc/skills/ holds project skills you WANT to commit and share.
+.omc/*
+!.omc/skills/
+!.omc/skills/**
+.omx/
+
+# --- Claude Code personal overrides ---
+.claude/settings.local.json
+
+# --- Common ---
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+dist/
+build/
+__pycache__/
+.venv/
