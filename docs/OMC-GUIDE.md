@@ -256,7 +256,8 @@ For **bugs**, use `deep-analyze <symptom>`, then `ralph: fix <bug> with a regres
    `.omc/skills/`, and it's injected automatically whenever matching keywords come up.
 10. **Run `/omc-doctor` after updates.** Update with `/plugin marketplace update omc`, then
     `/omc-setup`.
-11. **One orchestration framework at a time.** If another workflow plugin is also enabled
+11. **Pair with Chrome DevTools for front-end work.** Put browser checks in the "done when" so verify loops have real evidence. See `docs/CHROME-DEVTOOLS-GUIDE.md` §8.
+12. **One orchestration framework at a time.** If another workflow plugin is also enabled
     (for example *superpowers*, which OMC was partly inspired by), their instructions can
     overlap or compete. If behaviour looks confused, disable one for this project.
 
